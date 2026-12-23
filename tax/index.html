@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세무법인 000 | 주식 양도소득세 계산과 신고 대행</title>
+<meta name="description" content="주식 양도소득세, 프로그램으로 직접 계산하거나 세무법인 000에 신고를 맡기세요. 전화 상담 000-0000-0000">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4M7 12l3-3 2 2 4-4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11M9 8h6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 4V2.8h6V4M9 13l2.2 2.2L15.5 11"/></symbol>
+  <symbol id="i-date" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3M8 17.5h7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3.2l1.6 4.4-2.2 1.7a13 13 0 0 0 6.3 6.3l1.7-2.2L21 14.8V18a3 3 0 0 1-3.2 3A16 16 0 0 1 3 6.200A3 3 0 0 1 6 3z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">세무법인 000</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav id="nav" aria-label="주 메뉴">
+      <ul>
+        <li><a href="#service">서비스 소개</a></li>
+        <li><a href="stock-tax.html#check">신고 대상 확인</a></li>
+        <li><a href="stock-tax.html#about">주식 양도소득세란?</a></li>
+        <li><a href="#guide">이용 방법</a></li>
+        <li><a href="#center">고객센터</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div class="text">
+        <h1>주식 양도소득세,<br>어려우면 맡기세요</h1>
+        <p>세무법인 000가 계산부터 신고까지 도와드립니다. 직접 계산하실 분은 자동계산 프로그램을 이용하세요.</p>
+        <div class="acts">
+          <a class="btn accent" href="#center">신고 대행 상담</a>
+          <a class="btn line" href="stock-tax.html#check">신고 대상 확인</a>
+        </div>
+      </div>
+      <img class="mark" src="이미지/main_visual.png" width="722" height="592" alt="세무법인 000 화살표 문양">
+      <form class="login" id="login" novalidate>
+        <h2>프로그램 로그인</h2>
+        <p>비밀번호 없이 이메일로 받은 번호를 입력합니다.</p>
+        <label for="email">이메일 주소</label>
+        <div class="row"><input id="email" type="email" autocomplete="email"></div>
+        <button class="btn line" type="button" id="send">인증번호 받기</button>
+        <label for="otp">인증번호(OTP)</label>
+        <div class="row"><input id="otp" class="num" inputmode="numeric" autocomplete="one-time-code"></div>
+        <button class="btn go" type="submit">로그인</button>
+        <p class="msg" id="msg" role="status"></p>
+        <p class="join">처음이신가요? <a href="#guide">회원가입 방법 보기</a></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="wrap quick">
+    <ul>
+      <li><a href="#service"><svg class="i" aria-hidden="true"><use href="#i-screen"/></svg>솔루션 소개</a></li>
+      <li><a href="stock-tax.html#check"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>신고 대상 확인</a></li>
+      <li><a href="stock-tax.html#about"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg>세금 계산 원리</a></li>
+      <li><a href="stock-tax.html#dates"><svg class="i" aria-hidden="true"><use href="#i-date"/></svg>신고 기한</a></li>
+      <li><a href="#center"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a></li>
+    </ul>
+  </div>
+
+  <section class="guide" id="guide">
+    <div class="wrap">
+      <h2>프로그램은 이렇게 이용하세요</h2>
+      <p class="lead">회원가입이나 프로그램 오류는 세무법인 000(000-0000-0000)로 문의해 주세요.</p>
+      <ol class="steps">
+        <li><h3>회원가입 문의</h3><p>전화로 가입 방법을 안내받습니다.</p></li>
+        <li><h3>인증번호 받기</h3><p>이메일 주소를 입력하고 [인증번호 받기]를 누릅니다.</p></li>
+        <li><h3>이메일 확인</h3><p>받은 편지함에서 인증번호를 확인합니다.</p></li>
+        <li><h3>로그인</h3><p>인증번호를 입력하고 [로그인]을 누릅니다.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <h2>편한 방법을 고르세요</h2>
+      <p class="lead">세무사에게 모두 맡기셔도 되고, 프로그램으로 세금을 먼저 계산해 보셔도 됩니다.</p>
+      <div class="ways">
+        <div class="way main">
+          <h3>세무사에게 신고 맡기기</h3>
+          <p>서류가 복잡하거나 신고가 처음이신 분께 알맞습니다.</p>
+          <ul>
+            <li>신고 대상인지 먼저 확인해 드립니다</li>
+            <li>거래 자료를 바탕으로 세금을 계산합니다</li>
+            <li>양도소득세 신고를 대신 진행합니다</li>
+            <li>세금을 줄일 수 있는 방법을 상담해 드립니다</li>
+          </ul>
+          <a class="btn accent num" href="tel:000-0000-0000">000-0000-0000 전화하기</a>
+        </div>
+        <div class="way">
+          <h3>프로그램으로 직접 계산하기</h3>
+          <p>거래 자료를 입력하면 주식 양도소득세를 자동으로 계산합니다.</p>
+          <ul>
+            <li>이메일 인증번호로 간편하게 로그인</li>
+            <li>입력한 자료를 기초로 자동 계산</li>
+          </ul>
+          <a class="btn" href="#login">로그인하기</a>
+          <small>계산 결과는 참고용이며, 그대로 신고에 사용할 수 없습니다.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="help" id="center">
+    <div class="wrap center">
+      <div>
+        <h2>궁금한 점은 전화로 물어보세요</h2>
+        <p class="lead">신고 대행, 절세 상담, 회원가입, 프로그램 오류까지 한 번호로 안내해 드립니다.</p>
+        <a class="tel num" href="tel:000-0000-0000">000-0000-0000</a>
+      </div>
+      <dl class="contact num">
+        <div><dt>이메일</dt><dd><a href="mailto:example@example.com">example@example.com</a></dd></div>
+        <div><dt>팩스</dt><dd>000-0000-0000</dd></div>
+        <div><dt>주소</dt><dd>서울특별시 OO구 OO로 000</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<div class="sites">
+  <div class="wrap">
+    <b>관련 사이트</b>
+    <ul>
+      <li><a href="https://www.hometax.go.kr" target="_blank" rel="noopener"><span class="pic"><img src="이미지/images.png" alt=""></span>국세청 홈택스</a></li>
+      <li><a href="https://dart.fss.or.kr" target="_blank" rel="noopener"><span class="pic"><img src="이미지/img.jpg" alt=""></span>전자공시</a></li>
+      <li><a href="https://www.krx.co.kr" target="_blank" rel="noopener"><span class="pic"><img class="fit" src="이미지/Korea_Exchange_Logo.svg.webp" alt=""></span>한국거래소</a></li>
+      <li><a href="https://www.k-otc.or.kr" target="_blank" rel="noopener"><span class="pic"><img class="fit" src="이미지/e.jpg" alt=""></span>장외시장</a></li>
+      <li><a href="https://www.38.co.kr" target="_blank" rel="noopener"><span class="pic">38</span>38커뮤니케이션</a></li>
+    </ul>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <p>대표자 000 · 서울특별시 OO구 OO로 000</p>
+    <p class="num">전화 000-0000-0000 · 팩스 000-0000-0000 · 이메일 example@example.com</p>
+    <p>본 프로그램은 고객이 제공한 자료를 기초로 계산되는 프로그램으로 해당 결과로 신고를 진행할 수 없으며, 신고 진행 시 당사는 어떠한 법적 책임이 없음을 알려드립니다. 본 시스템은 특허로 보호받을 예정입니다.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn accent" href="tel:000-0000-0000">전화 상담</a>
+  <a class="btn" href="#login">로그인</a>
+</div>
+
+<script src="common.js"></script>
+<script>
+// 로그인: 화면만 구현된 상태입니다. 기존 서버의 인증번호 발급·로그인 기능을 아래 두 곳에 연결하세요.
+const say = t => { $("msg").textContent = t; };
+const NOT_READY = "새 화면에는 아직 로그인 기능이 연결되지 않았습니다. 000-0000-0000로 문의해 주세요.";
+function emailOk() {
+  if ($("email").value && $("email").checkValidity()) return true;
+  say("이메일 주소를 정확히 입력해 주세요."); $("email").focus(); return false;
+}
+$("send").addEventListener("click", () => {
+  if (emailOk()) say(NOT_READY); // TODO: 인증번호 발급 연결
+});
+$("login").addEventListener("submit", e => {
+  e.preventDefault();
+  if (!emailOk()) return;
+  if (!$("otp").value.trim()) { say("이메일로 받은 인증번호를 입력해 주세요."); $("otp").focus(); return; }
+  say(NOT_READY); // TODO: 로그인 연결
+});
+</script>
+</body>
+</html>
